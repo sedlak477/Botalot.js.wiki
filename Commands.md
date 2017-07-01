@@ -1,4 +1,3 @@
-# Commands
 Commands are pieces of code that can be invoked by a chat message.
 
 Base syntax:  
