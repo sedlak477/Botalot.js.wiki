@@ -5,7 +5,7 @@ Base syntax:
 `<command_prefix><command_name> {args}`  
 ex. `!ping test`
 
-The `command_prefix` indicates that the message sent is a command: `!help`.  
+The `command_prefix` indicates that the message sent is a command.  
 The prefix can be canged in the settings.
 
 The `command_name` is the name of the command to be invoked.
@@ -37,6 +37,7 @@ This command respondes with a random picture to the caller
         name: "tree",
         callback: function (message, args) {
             message.reply("Here is a lovely tree for you! :smile:", {
+                // Select a random picture URL from the list
                 files: [this.pictures[Math.floor(Math.random() * this.pictures.length)]]
             });
         },
