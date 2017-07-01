@@ -1,4 +1,3 @@
-# Settings
 Settings can be configured in the settings.json file.
 
 So far the following settings exist:
