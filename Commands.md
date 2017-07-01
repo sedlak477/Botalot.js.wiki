@@ -24,4 +24,29 @@ callback | `function(Message, string[])` | The function executed when the comman
 usage | `string` | A short description of how to use the command
 context | `object` | The object the `this` keyword of the command function points to; It persists between function calls and should be used to store data.
 
-> **NOTE:** The context object is the same between all guilds and DMs!
+> **NOTE:** The context object is the same between all guilds and DMs!  
+> So if you have to save data per guild you have to adjust your code accordingly.
+
+### Example
+This command respondes with a random picture to the caller
+
+```javascript
+[
+...
+    {
+        name: "tree",
+        callback: function (message, args) {
+            message.reply("", {
+                files: [this.pictures[Math.floor(Math.random() * this.pictures.length)]]
+            });
+        },
+        context: {
+            pictures: ["https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ash_Tree_-_geograph.org.uk_-_590710.jpg/450px-Ash_Tree_-_geograph.org.uk_-_590710.jpg",
+                "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Larix_decidua_Aletschwald.jpg/450px-Larix_decidua_Aletschwald.jpg",
+                "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Dwarf_Japanese_Juniper%2C_1975-2007.jpg/456px-Dwarf_Japanese_Juniper%2C_1975-2007.jpg"]
+        },
+        usage: "!tree"
+    }
+...
+]
+```
