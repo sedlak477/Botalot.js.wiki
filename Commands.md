@@ -27,7 +27,7 @@ context | `object` | The object the `this` keyword of the command function point
 > **NOTE:** The context object is the same between all guilds and DMs!  
 > So if you have to save data per guild you have to adjust your code accordingly.
 
-### Example
+### Example definition
 This command respondes with a random picture to the caller
 
 ```javascript
@@ -36,7 +36,7 @@ This command respondes with a random picture to the caller
     {
         name: "tree",
         callback: function (message, args) {
-            message.reply("", {
+            message.reply("Here is a lovely tree for you! :smile:", {
                 files: [this.pictures[Math.floor(Math.random() * this.pictures.length)]]
             });
         },
