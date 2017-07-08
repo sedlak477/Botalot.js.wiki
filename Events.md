@@ -5,3 +5,5 @@ The following classes are event emitters:
 Name | Description
 --- | ---
 `login` | After successful login
+`close` | After bot shut down
+`message` | When the bot receives a message
