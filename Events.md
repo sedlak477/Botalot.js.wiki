@@ -1,3 +1,7 @@
+The following classes are event emitters:
+
 ## WololoBot
 
-* `login`
+Name | Description
+--- | ---
+`login` | After successful login
