@@ -44,3 +44,7 @@ This command respondes with a random picture of a tree to the caller
 ...
 ]
 ```
+
+## Command sets
+
+Command sets are simply an array of command definitions, they can be loaded from JSON data and converted into command objects via `parseCommands()` in `command.js`.
