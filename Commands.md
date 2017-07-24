@@ -18,13 +18,13 @@ There are currently 2 ways of adding new commands to the bot:
 
 An entry in a command set can have the following attributes:
 
-Property name | Type | Description
+Property name | Type | Required | Description
 --- | --- | ---
-name | `string` or `string[]` | `Required` The name or names of the command
-callback | `string` | `Required` The name of a predefined function
-usage | `string` | `Optional` A short description of how to use the command
-help| `string` | `Optional` A short description of how to use the command
-data | `object` | `Optional` An object the `this.data` points to. Intended to be used to store static data
+name | `string` or `string[]` | **Required** | The name or names of the command
+callback | `string` | **Required** | The name of a predefined function
+usage | `string` | Optional | A short description of how to use the command
+help| `string` | Optional | A short description of how to use the command
+data | `object` | Optional | An object the `this.data` points to. Intended to be used to store static data
 
 ### Example definition
 This command respondes with a random picture of a tree to the caller
