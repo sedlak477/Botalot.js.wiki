@@ -25,6 +25,7 @@ callback | `string` | **Required** | The name of a predefined function
 usage | `string` | Optional | A short description of how to use the command
 help| `string` | Optional | A short description of how to use the command
 data | `object` | Optional | An object the `this.data` points to. Intended to be used to store static data
+permissions | `string[]` | A list of permissions required to execute this command; If a user has one of the listed permissions he is authorized to execute the command
 
 ### Example definition
 This command respondes with a random picture of a tree to the caller
