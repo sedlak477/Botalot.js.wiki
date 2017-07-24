@@ -19,7 +19,7 @@ There are currently 2 ways of adding new commands to the bot:
 An entry in a command set can have the following attributes:
 
 Property name | Type | Required | Description
---- | --- | ---
+--- | --- | --- | ---
 name | `string` or `string[]` | **Required** | The name or names of the command
 callback | `string` | **Required** | The name of a predefined function
 usage | `string` | Optional | A short description of how to use the command
